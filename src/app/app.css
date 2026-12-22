@@ -138,6 +138,9 @@ h1 .alt .ch { background: linear-gradient(100deg, var(--acc), var(--acc2)); back
 .live b { width: 7px; height: 7px; border-radius: 50%; background: #7ee787; animation: pulse 2s infinite; }
 .card h3 { font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 36px; line-height: 1.05; margin-bottom: 10px; }
 .card p { color: #a9b1c3; line-height: 1.55; font-size: 15px; }
+.shot { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 650; object-fit: cover; object-position: top center; margin: 2px 0 16px;
+  border-radius: 14px; border: 1px solid var(--line); background: #0b1020; transition: border-color .3s, transform .35s ease-out; }
+.card:hover .shot { border-color: hsl(var(--h) 80% 60% / .55); transform: translateY(-2px); }
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 18px 0 0; }
 .chips li { font: 12px 'JetBrains Mono', monospace; padding: 5px 10px; border-radius: 8px; background: #ffffff0d; color: #cfd4e1; }
 .card footer { margin-top: auto; padding-top: 22px; display: flex; gap: 16px; align-items: center; }

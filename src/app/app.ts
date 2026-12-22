@@ -8,6 +8,7 @@ interface Project {
   stack: string[];
   repo: string;
   demo?: string;
+  shot?: string;
   newTab?: boolean;
   status?: string;
   facts?: string[];
@@ -74,6 +75,17 @@ export class App {
 
   protected readonly projects: Project[] = [
     {
+      name: 'KidsCode',
+      kind: 'Graduation project',
+      summary: 'Educational website that teaches children maths, chemistry and programming through interactive games, with student and teacher accounts, course enrolment and an admin dashboard. My graduation project. The live demo is a read-only snapshot with sample data (demo logins are on the page).',
+      stack: ['PHP', 'MySQL', 'JavaScript', 'Bootstrap'],
+      repo: this.gh + 'KidsCode-Graduation-Project',
+      demo: this.pages + 'KidsCode-Graduation-Project/demo/',
+      shot: 'projects/kidscode.jpg',
+      size: 'wide',
+      hue: 15,
+    },
+    {
       name: 'Company.PL',
       kind: 'Back end MVC',
       summary: 'Company management app built with ASP.NET Core MVC: departments and employees with full CRUD, and a login. The live demo uses SQLite and made-up data so it can run on free hosting (the original uses SQL Server). Demo login: demo@example.com / Demo@123.',
@@ -87,29 +99,26 @@ export class App {
       stack: ['ASP.NET Core MVC', 'EF Core', 'SQL Server', 'Identity'],
       repo: this.gh + 'Company.PL',
       demo: 'https://companypl-demo-production.up.railway.app/',
+      shot: 'projects/company-pl.jpg',
       newTab: true,
-      size: 'wide',
+      size: 'std',
       hue: 160,
     },
     {
-      name: 'KidsCode',
-      kind: 'Graduation project',
-      summary: 'Educational website that teaches kids math, chemistry and programming through interactive games. The live demo is a read-only snapshot with sample data (demo logins on the page).',
-      stack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'PHP', 'MySQL'],
-      repo: this.gh + 'KidsCode-Graduation-Project',
-      demo: this.pages + 'KidsCode-Graduation-Project/demo/',
+      name: 'Ecommerce.Solution',
+      kind: 'Back end API',
+      status: 'Code only',
+      summary: 'E-commerce REST API on onion architecture: a product catalogue with brands and types, a basket a shopper builds before signing in, and checkout that turns the basket into an order. JWT authentication guards the endpoints that change data, and validation failures come back in one consistent error shape. No hosted demo: it needs SQL Server, though it can also start on an in-memory database for a quick look.',
+      facts: [
+        'Onion layers: Domain, Services, Persistence, Presentation, Shared',
+        'Endpoints for products, brands, types, basket, orders and accounts',
+        'JWT auth, request validation and a shared Result / ApiError shape',
+        'EF Core migrations on SQL Server, plus an in-memory mode for demos',
+      ],
+      stack: ['ASP.NET Core Web API', 'EF Core', 'SQL Server', 'JWT'],
+      repo: this.gh + 'Ecommerce.Solution',
       size: 'std',
-      hue: 15,
-    },
-    {
-      name: 'Weather App',
-      kind: 'Front end',
-      summary: 'Shows weather data from a public weather API.',
-      stack: ['JavaScript', 'REST API'],
-      repo: this.gh + 'weather-app-api',
-      demo: this.pages + 'weather-app-api/',
-      size: 'sm',
-      hue: 190,
+      hue: 45,
     },
     {
       name: 'IT Help Desk App',
@@ -118,8 +127,20 @@ export class App {
       stack: ['Node.js', 'SQLite', 'JavaScript', 'HTML', 'CSS'],
       repo: this.gh + 'it-help-desk-demo',
       demo: this.pages + 'it-help-desk-demo/',
-      size: 'std',
+      shot: 'projects/helpdesk.jpg',
+      size: 'wide',
       hue: 220,
+    },
+    {
+      name: 'Weather App',
+      kind: 'Front end',
+      summary: 'Shows current weather for any city from a public weather API.',
+      stack: ['JavaScript', 'REST API'],
+      repo: this.gh + 'weather-app-api',
+      demo: this.pages + 'weather-app-api/',
+      shot: 'projects/weather.jpg',
+      size: 'std',
+      hue: 190,
     },
     {
       name: 'Bookmark',
@@ -140,22 +161,6 @@ export class App {
       demo: this.pages + 'LoginSystem/',
       size: 'sm',
       hue: 330,
-    },
-    {
-      name: 'Ecommerce.Solution',
-      kind: 'Back end API',
-      status: 'In progress',
-      summary: 'My practice project for an e-commerce REST API with onion architecture. Early stage: the layers, the product entities and the first migration are in place. Authentication, validation and the API endpoints are still to build. Code only, no hosted demo.',
-      facts: [
-        'Onion layers: Domain, Services, Persistence, Presentation, Shared',
-        'Entities: Product, ProductBrand, ProductType',
-        'EF Core DbContext, entity configuration and a SQL Server migration',
-        'Not built yet: JWT, roles, validation, pagination, tests',
-      ],
-      stack: ['ASP.NET Core Web API', 'EF Core', 'SQL Server'],
-      repo: this.gh + 'Ecommerce.Solution',
-      size: 'std',
-      hue: 45,
     },
   ];
 

@@ -129,6 +129,9 @@
             }
           </header>
           <h3>{{ p.name }}</h3>
+          @if (p.shot) {
+            <img class="shot" [src]="p.shot" [alt]="p.name + ' screen'" loading="lazy" decoding="async" />
+          }
           <p>{{ p.summary }}</p>
           @if (p.facts) {
             <ul class="facts">
