@@ -88,7 +88,7 @@ export class App {
     {
       name: 'Company.PL',
       kind: 'Back end MVC',
-      summary: 'Company management app built with ASP.NET Core MVC: departments and employees with full CRUD, and a login. The live demo uses SQLite and made-up data so it can run on free hosting (the original uses SQL Server). Demo login: demo@example.com / Demo@123.',
+      summary: 'Company management app built with ASP.NET Core MVC: departments and employees with full CRUD, and a login. A demo build with SQLite and made-up data lives in the Company.PL-demo repo (demo login: demo@example.com / Demo@123); the project itself runs on SQL Server.',
       facts: [
         'N-Tier: Presentation (MVC), Business Logic, Data Access',
         'Generic and specific repositories, Unit of Work',
@@ -98,9 +98,7 @@ export class App {
       ],
       stack: ['ASP.NET Core MVC', 'EF Core', 'SQL Server', 'Identity'],
       repo: this.gh + 'Company.PL',
-      demo: 'https://companypl-demo-production.up.railway.app/',
       shot: 'projects/company-pl.jpg',
-      newTab: true,
       size: 'std',
       hue: 160,
     },
